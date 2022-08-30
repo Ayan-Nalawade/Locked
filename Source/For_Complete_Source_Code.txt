@@ -1,0 +1,13 @@
+Hello there,
+
+if you already looked at the source code, you might see that it does not have the entire code, if you want to see the code or contribute in it you will need to email me on my email
+(ayannalawade@gmail.com) with the following syntax:
+
+Title/Subject: I would like to see the source code for the repository "Locked" (DO NOT INCLUDE THIS: I would kindly ask for this to be the format so it would be easier for me to find your email) 
+
+Name: <Your fullname would be required>
+State/Country: <Just to clearify this, I DO NOT want to address, I just need which state/province/country I am getting you're email from>
+Purpose of the source code: <Some eg. I am a professor and admire your code, I am a enthusiast and would like to contribute>
+
+NOTE: If I feel you're responce is adequete, I would simply reply with the source code, although if I feel this responce is not valid, I would simply reply with read and if I require some more information I would ask them to you. 
+	I am sorry if I take some time to reply.
